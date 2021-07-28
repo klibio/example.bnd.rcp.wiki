@@ -7,7 +7,7 @@ The start script requires two environmental variables to be set: DOCKER_USER and
 
 After the docker build the container is started with this command:
 ```
-docker run -d -e POP='1' --mount type=bind,source="$(pwd)"/ressources,target=/data/target --name test "${IMAGE}latest"
+docker run -d -e POP='1' --mount type=bind,source="$(pwd)"/ressources,target=/data/target --name test "klibio/example.bnd.rcp:latest"
 ```
 
 This starts the container in test mode, which will execute a test script and give the results back inside a test file in the ressources folder inside the repository. This is solely used to give a Proof of Performance in the pipeline process. If the PoP fails, so does the pipeline and the artifact is not pushed.
