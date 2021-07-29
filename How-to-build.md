@@ -9,7 +9,7 @@ The `Export tasks` section of the results lists multiple export tasks correlatin
 
 The result of the export task in gradle is an executable jar file which is located in `<repository_topLevel>/<project_folder>/generated/distributions/executable`
 
-Note: <yourPlatform> equals to either `linux.gtk`,`win32.win32` or `macosx.cocoa`.
+Note: `<yourPlatform>` equals to either `linux.gtk`,`win32.win32` or `macosx.cocoa`.
 
 ### example.rcp.headless - EquinoxApp
 
