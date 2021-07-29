@@ -1,4 +1,4 @@
-#Gradle project builds
+# Gradle project builds
 
 Gradle in combination with bndtools make the build process straight forward. First execute 
 ```
