@@ -3,7 +3,6 @@
 # bash
 DATE=$(date +'%Y.%m.%d-%H.%M.%S')
 IMAGE="klibio/example.bnd.rcp"
-
 docker build \
   --no-cache \
   --progress=plain \
@@ -12,10 +11,12 @@ docker build \
   . -t "$IMAGE:$DATE" -t "${IMAGE}:latest"
 
 # powershell
+set-variable -name BUILD_DATE -value $(Get-Date -UFormat +'%Y-%m-%dT%H:%M:%SZ')
+set-variable -name IMAGE -value "klibio/example.bnd.rcp"
 docker build `
   --no-cache `
   --progress=plain `
-  --build-arg BUILD_DATE=$(Get-Date -UFormat +'%Y-%m-%dT%H:%M:%SZ') `
+  --build-arg BUILD_DATE=$BUILD_DATE `
   --build-arg VCS_REF=$(git rev-list -1 HEAD) `
   -t ${IMAGE}:latest . 
 ```
