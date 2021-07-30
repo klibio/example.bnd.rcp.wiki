@@ -1,3 +1,25 @@
+# Build
+```bash
+# bash
+DATE=$(date +'%Y.%m.%d-%H.%M.%S')
+IMAGE="klibio/example.bnd.rcp"
+
+docker build \
+  --no-cache \
+  --progress=plain \
+  --build-arg BUILD_DATE=${DATE} \
+  --build-arg VCS_REF=$(git rev-list -1 HEAD) \
+  . -t "$IMAGE:$DATE" -t "${IMAGE}:latest"
+
+# powershell
+docker build `
+  --no-cache `
+  --progress=plain `
+  --build-arg BUILD_DATE=$(Get-Date -UFormat +'%Y-%m-%dT%H:%M:%SZ') `
+  --build-arg VCS_REF=$(git rev-list -1 HEAD) `
+  -t ${IMAGE}:latest . 
+```
+
 ## Usage
 
 To use a prepared container which includes all of the example projects and a GUI inside the browser execute the following snippet as script or command.
