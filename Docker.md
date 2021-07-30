@@ -1,6 +1,6 @@
 # Build
 ```bash
-# bash
+#!/bin/bash
 DATE=$(date +'%Y.%m.%d-%H.%M.%S')
 IMAGE="klibio/example.bnd.rcp"
 docker build \
@@ -26,9 +26,15 @@ docker build `
 To use a prepared container which includes all of the example projects and a GUI inside the browser execute the following snippet as script or command.
 
 ```bash
+
 #!/bin/bash
 docker container run -d \
   -p 5800:5800/tcp \
+  klibio/example.bnd.rcp
+
+# powershell
+docker container run -d `
+  -p 5800:5800/tcp `
   klibio/example.bnd.rcp
 ```
 
