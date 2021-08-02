@@ -1,12 +1,12 @@
 # Project: example.bnd.eclipse
-This GitHub repo shows the usage of Eclipse RCP framework with Bndtools.
-Contained is a bndtools configuration referencing Eclipse Platform 4.18 and corresponding Simultaneous 2020.12 release.
+This repo shows the usage of Eclipse RCP framework developed with Bndtools and executed in Debian Docker container WITH UI via WebBrowser.
 
-Project `example.rcp.headless` contains a minimal console Eclipse RCP application.
+Target Eclipse environment is `Eclipse Platform 4.18` and corresponding `Simultaneous Release 2020.12`
 
-Project `example.rcp.ui` contains a minimal Eclipse SWT UI application
+There are multiple projects contained
 
-Project `example.rcp.app.ui` contains a minimal Eclipse RCP UI application with a Platform specific product for win32, linux and macosx.
-
+1. `example.rcp.headless` contains a minimal console Eclipse RCP application.
+2. `example.rcp.ui` contains a minimal Eclipse SWT UI application
+3. `example.rcp.app.ui` contains a minimal Eclipse RCP UI application with a Platform specific product for win32, linux and macosx.
 
 Please refer to the specific pages in the wiki for the specific topics.
